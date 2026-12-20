@@ -8,6 +8,20 @@ This plugin adds a ✨ **润色 (Polish)** button right next to the model select
 
 Nothing about the polish is silent: you see the result, the model that produced it, how long it took, and what it cost in tokens.
 
+## Quick guide: three modes, nine templates, the 30-second rule
+
+The panel's top tabs pick which template family rewrites your text — nine templates in three families; switching a tab switches the template dropdown:
+
+| Tab | What it polishes | Templates (first one is the default) |
+| --- | --- | --- |
+| System prompt | the AI's job description (persona, rules, flow) | General (faithful to the original) · Analytical structure (full 8-section document) · Hermes-SOUL / OpenClaw-SOUL (persona file) |
+| User prompt | the task ticket you send | Basic (quick fix) · Professional (precise params & constraints) · Stepwise planning (execution plan) |
+| Iterate | revising the previous result or draft (note required) | General iterate (targeted, minimal) · SOUL iterate (persona-file only) |
+
+The 30-second rule: changing the AI's persona/rules → system tab; your own sentence → user tab; revising on top of the last version → iterate tab. Inside a family: want safety → the first item (default); want a formal full document → Analytical structure; want a persona file → the SOUL family; want a step plan → Stepwise planning / Professional. Unsure? Stay on the default; then iterate with a written note — every version lands in history for compare and rollback.
+
+Per-control reference for the whole panel (pinned default template, history & consent, undo chip, variable extraction, window geometry): [Settings Panel Attribute Introduction and User Guide](./docs/settings-panel-guide.zh.md) (Chinese).
+
 ## What it actually does
 
 **1. Rewrites your draft, you keep control.**
@@ -149,11 +163,11 @@ with a step-by-step guide in [market/SUBMITTING.zh.md](./market/SUBMITTING.zh.md
 
 ## Upstream chain & credits
 
-This repository is a repackaged derivative. The full upstream chain, with thanks to every original author:
+This repository is a derivative I repackaged. The full upstream chain, with thanks to every original author:
 
 1. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — the original prompt-optimizer project; its template texts and flows are the heart of the polish engine. Thanks to linshenkx and the original author(s).
 2. [benrong2048-boop/dsh-prompt-polish](https://github.com/benrong2048-boop/dsh-prompt-polish) — the DSH plugin packaging (✨ polish seat, panel, history, comparison) that this repository is derived from. Thanks to benrong2048-boop.
-3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) — this repository: the owner's own copy, maintained for personal use and market submission.
+3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) — this repository: my own maintained copy, for my personal use and market submission.
 
 All upstream work remains credited to its authors; the AGPL-3.0 license is inherited by this derivative.
 

@@ -4,7 +4,25 @@
 
 在 DSH 的输入框旁边加一个 ✨ 润色按钮：写下你的需求，点一下，几秒钟拿到一份带角色、目标、约束和输出格式的完整提示词。默认只写回输入框，发不发由你。
 
-润色引擎移植自 [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)（AGPL-3.0），十套模板逐字保留；按钮、面板、历史与对比由本仓库实现。
+润色引擎由我从 [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)（AGPL-3.0）移植，十套模板逐字保留；按钮、面板、历史与对比由我实现并维护。
+
+## 快速上手：三种模式、九个模板、三十秒选择法
+
+润色面板顶部有三个模式页签，分别对应一个模板族（共九个模板）；切换页签，模板下拉会换成该族列表：
+
+| 页签 | 润色对象 | 族内模板（第一项为默认） |
+| --- | --- | --- |
+| 系统提示词 | AI 的「岗位说明书」（人设、规则、流程） | 通用优化（忠于原文）· 分析式结构优化（全套八段式结构化文档）· Hermes-SOUL / OpenClaw-SOUL（SOUL.md 人格档案） |
+| 用户提示词 | 你每次发给 AI 的任务单 | 基础优化（快速修补）· 专业优化（更精准的参数与约束）· 步骤化规划（拆成执行计划） |
+| 迭代优化 | 在上一版结果或草稿上再改（意见必填） | 通用迭代（定向小改）· SOUL 定向迭代（人格档案专用） |
+
+三十秒选择法：
+
+1. 改 AI 的人设/规则 → 系统提示词页签；改你自己那句话 → 用户提示词页签；在上一版基础上再改 → 迭代优化页签。
+2. 族内选模板：想稳妥、忠于原意 → 第一项（默认）；想要「正式全套文档」→ 分析式结构优化；想要人格档案 → SOUL 族；想把任务拆成分步计划 → 步骤化规划 / 专业优化。
+3. 拿不准就停在默认第一项；不满意再用「迭代优化」写意见微调——每版都进历史，可随时对比回退。
+
+面板逐控件说明（默认模板钉住、历史与授权、撤销 chip、变量提取、窗口拖动缩放等）见[设置面板属性介绍与用户指南](./docs/settings-panel-guide.zh.md)。
 
 ## 功能与实现
 
@@ -124,11 +142,11 @@ node compare-upstream.mjs # 审计：模板正文与上游逐字比对（需 $en
 
 ## 上游链条与致谢
 
-本仓库为重新打包的衍生作品，完整上游链条如下，感谢每一位原作者：
+本仓库是我重新打包的衍生作品，完整上游链条如下，感谢每一位原作者：
 
 1. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) —— 最初的提示词优化器项目，润色引擎的核心模板与流程出自该仓库。感谢 linshenkx 及原作者。
 2. [benrong2048-boop/dsh-prompt-polish](https://github.com/benrong2048-boop/dsh-prompt-polish) —— DSH 插件化封装（✨ 润色座位、面板、历史与对比），本仓库由其衍生而来。感谢 benrong2048-boop。
-3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) —— 本仓库：仓库所有者的自用副本，用于个人维护与市场提交。
+3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) —— 本仓库：我自用并维护的副本，用于我的个人维护与市场提交。
 
 上游作品权益归各原作者所有；本衍生作品继承 AGPL-3.0 协议。
 
