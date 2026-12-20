@@ -163,11 +163,11 @@ with a step-by-step guide in [market/SUBMITTING.zh.md](./market/SUBMITTING.zh.md
 
 ## Upstream chain & credits
 
-This repository is a derivative I repackaged. The full upstream chain, with thanks to every original author:
+This repository stands on two upstream projects. Here is the full chain, with thanks to every original author:
 
 1. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — the original prompt-optimizer project; its template texts and flows are the heart of the polish engine. Thanks to linshenkx and the original author(s).
 2. [benrong2048-boop/dsh-prompt-polish](https://github.com/benrong2048-boop/dsh-prompt-polish) — the DSH plugin packaging (✨ polish seat, panel, history, comparison) that this repository is derived from. Thanks to benrong2048-boop.
-3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) — this repository: my own maintained copy, for my personal use and market submission.
+3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) — this repository: the copy I maintain and submit to the DSH market.
 
 All upstream work remains credited to its authors; the AGPL-3.0 license is inherited by this derivative.
 

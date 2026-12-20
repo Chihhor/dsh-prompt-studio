@@ -4,7 +4,7 @@
 
 在 DSH 的输入框旁边加一个 ✨ 润色按钮：写下你的需求，点一下，几秒钟拿到一份带角色、目标、约束和输出格式的完整提示词。默认只写回输入框，发不发由你。
 
-润色引擎由我从 [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)（AGPL-3.0）移植，十套模板逐字保留；按钮、面板、历史与对比由我实现并维护。
+引擎不是从零写的：模板和流程来自 [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)（AGPL-3.0），十套模板一字未改；打包成 DSH 插件的思路来自 benrong2048-boop/dsh-prompt-polish。我在移植的基础上，自己补上了按钮、面板、历史与对比这些功能，也由我维护。
 
 ## 快速上手：三种模式、九个模板、三十秒选择法
 
@@ -142,11 +142,11 @@ node compare-upstream.mjs # 审计：模板正文与上游逐字比对（需 $en
 
 ## 上游链条与致谢
 
-本仓库是我重新打包的衍生作品，完整上游链条如下，感谢每一位原作者：
+这个仓库站在两个上游项目肩膀上，完整链条如下，感谢每一位原作者：
 
 1. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) —— 最初的提示词优化器项目，润色引擎的核心模板与流程出自该仓库。感谢 linshenkx 及原作者。
 2. [benrong2048-boop/dsh-prompt-polish](https://github.com/benrong2048-boop/dsh-prompt-polish) —— DSH 插件化封装（✨ 润色座位、面板、历史与对比），本仓库由其衍生而来。感谢 benrong2048-boop。
-3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) —— 本仓库：我自用并维护的副本，用于我的个人维护与市场提交。
+3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) —— 本仓库：我自己维护、提交到 DSH 市场的那份。
 
 上游作品权益归各原作者所有；本衍生作品继承 AGPL-3.0 协议。
 
