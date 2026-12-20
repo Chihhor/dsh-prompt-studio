@@ -151,6 +151,8 @@ with a step-by-step guide in [market/SUBMITTING.zh.md](./market/SUBMITTING.zh.md
 
 This repository stands on two upstream projects. Here is the full chain, with thanks to every original author:
 
+The README prose (opening scenario, feature tour, the two examples, install & cost notes) is adapted from dsh-prompt-polish's README; the quick guide and the settings-panel guide in docs/ are written for this repository.
+
 1. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — the original prompt-optimizer project; its template texts and flows are the heart of the polish engine. Thanks to linshenkx and the original author(s).
 2. [benrong2048-boop/dsh-prompt-polish](https://github.com/benrong2048-boop/dsh-prompt-polish) — the DSH plugin packaging (✨ polish seat, panel, history, comparison) that this repository is derived from. Thanks to benrong2048-boop.
 3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) — this repository: the copy I maintain and submit to the DSH market.

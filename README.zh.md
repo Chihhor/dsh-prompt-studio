@@ -144,6 +144,8 @@ node compare-upstream.mjs # 审计：模板正文与上游逐字比对（需 $en
 
 这个仓库站在两个上游项目肩膀上，完整链条如下，感谢每一位原作者：
 
+README 正文（开场场景、功能介绍、两个实例、安装与费用说明）改写自 dsh-prompt-polish 的 README；「快速上手」一节与 docs/ 里的面板指南是为这个仓库新写的。
+
 1. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) —— 最初的提示词优化器项目，润色引擎的核心模板与流程出自该仓库。感谢 linshenkx 及原作者。
 2. [benrong2048-boop/dsh-prompt-polish](https://github.com/benrong2048-boop/dsh-prompt-polish) —— DSH 插件化封装（✨ 润色座位、面板、历史与对比），本仓库由其衍生而来。感谢 benrong2048-boop。
 3. [Chihhor/dsh-prompt-studio](https://github.com/Chihhor/dsh-prompt-studio) —— 本仓库：我自己维护、提交到 DSH 市场的那份。
