@@ -22,6 +22,18 @@ The 30-second rule: changing the AI's persona/rules → system tab; your own sen
 
 Per-control reference for the whole panel (pinned default template, history & consent, undo chip, variable extraction, window geometry): [Settings Panel Attribute Introduction and User Guide](./docs/settings-panel-guide.zh.md) (Chinese).
 
+## What I added on top of the two upstream versions
+
+The upstream baseline already ships the three-mode tabs and nine templates (linshenkx/prompt-optimizer) plus the composer button, panel, consent-gated history with version-chain comparison, variable extraction and the write/send/copy buttons (benrong2048-boop/dsh-prompt-polish). What I added or fixed on top of that in this repo:
+
+- **Pinned default template**: the badge next to the template dropdown pins a template as your default; after a restart, in-place polish and opening the panel both prefer the pinned one, so "the one in use" and "the default" stay distinguishable.
+- **In-place polish with a persistent undo chip**: clicking the seat while the composer has a draft polishes it in place; the undo chip no longer vanishes after 1.8 s — it stays while the composer still matches the last write-back, and one click restores the pre-write-back draft.
+- **Free window geometry**: drag the title bar to move, the bottom-right handle to resize, double-click the title to reset; clicking outside no longer closes the panel, and the geometry is clamped to the viewport.
+- **Independent polish model**: the model dropdown can pin a specific model for polishing (remembered across restarts) or keep following the session model.
+- **Skill settings entry**: custom writing settings plus read-only DSH Skill references; hidden by default in this version (code kept).
+- **Theme & layout fixes**: dropdown popups now take theme tokens (no more white boxes); history list cards scroll instead of squashing when many entries.
+- **New docs**: the 30-second-rule quick guide and the per-control guide in docs/ — neither upstream has them.
+
 ## What it actually does
 
 **1. Rewrites your draft, you keep control.**
